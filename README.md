@@ -1,4 +1,9 @@
-## Hi there 👋
+Hi, I’m Tejaswini 👋  
+
+I’m an MSc Business Analytics graduate with a background in engineering, interested in applied data analytics, decision analytics, and machine learning for real-world problems. I enjoy working on end-to-end analytics projects, from data preparation and modelling to evaluation and business recommendations.
+
+
+
 
 <!--
 **tejaswinimurthy/tejaswinimurthy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
